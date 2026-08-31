@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Stas 👋 · Test Automation Engineer · Prague
+# Hey, I'm Stas 👋 · QA Automation Engineer · Prague
 
 ![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&pause=1000&color=00BFFF&center=true&vcenter=true&width=500&height=30&lines=Breaking+Things+Professionally;Will+Write+Tests+for+Coffee;Hardware+Whisperer;Automating+the+Boring+Stuff)
 
