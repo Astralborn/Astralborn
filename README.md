@@ -8,12 +8,3 @@
 [![Website](https://img.shields.io/badge/Website-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://astralborn.github.io/)
 
 </div>
-
----
-
-### 🧑‍💻 About Me
-
-- 🔧 Currently at **2N Telecommunications** — automated testing for embedded intercom devices & web interfaces
-- 🏭 Previously at **Rockwell Automation** — test automation for industrial EtherNet/IP networking libraries
-- 🐍 Python is my daily driver — test frameworks, CI tooling, desktop apps
-- 🎓 B.S. Electrical Engineering — Czech Technical University in Prague
